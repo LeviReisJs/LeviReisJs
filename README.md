@@ -28,7 +28,11 @@ O que costuma aparecer no meu código: **API-only**, autenticação **JWT assina
 **No que estou trabalhando:**
 
 - 🦷 **OdontoDose** — cálculo seguro de dose de anestésico local (PWA + app + portal)
-- ⚖️ **Mofebites** — relatórios de perícia odontolegal, Flutter + Rails + Supabase
+- ⚖️ **Mofebites** — relatórios de perícia odontolegal, Flutter + Rails + PostgreSQL
+- 🎓 **OdontoTrilha** — app de estudo gamificado e offline para estudantes de odontologia
+- 📇 **Prospecção B2B** — engine em Rust integrada ao Chatwoot
+- ⚡ **Quazans Sites** — prévias de sites em Cloudflare Workers
+- 🔎 **SondaAI Vault** — busca híbrida em literatura odontológica
 - 🎟️ **TRIIX** — backend Rails do clube de benefícios e app Flutter do assinante
 - 🧠 **cerebro-odonto** — vault de referência odontológica com busca semântica
 - 🔌 **mcp-openi-server** — MCP server open source para imagens médicas do NLM
@@ -41,11 +45,11 @@ O que costuma aparecer no meu código: **API-only**, autenticação **JWT assina
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=ruby,rails,python,php,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ruby,rails,rust,python,fastapi,php,nodejs&theme=dark" />
 
 **Mobile e Front**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,ts,react,vite,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,ts,react,vue,vite,html,css&theme=dark" />
 
 **Dados**
 
@@ -53,7 +57,7 @@ O que costuma aparecer no meu código: **API-only**, autenticação **JWT assina
 
 **Infra e Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=docker,nginx,cloudflare,githubactions,git,github,linux,wordpress&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,nginx,cloudflare,workers,githubactions,git,github,linux,wordpress&theme=dark" />
 
 </div>
 
@@ -101,8 +105,9 @@ O que costuma aparecer no meu código: **API-only**, autenticação **JWT assina
 <sub>Onde cada linguagem aparece no meu trabalho</sub>
 
 <img src="https://img.shields.io/badge/Ruby-2%20backends%20em%20produção-6D28D9?style=flat-square&logo=ruby&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-OdontoDose-8B31D8?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-2%20apps%20Flutter-AE2DB0?style=flat-square&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-OdontoDose%20e%20Quazans%20Sites-8B31D8?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-3%20apps%20Flutter-AE2DB0?style=flat-square&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-engine%20B2B-BE185D?style=flat-square&logo=rust&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-MCP%20e%20busca%20semântica-CC1C6B?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/PHP-plugin%20WordPress-EC4899?style=flat-square&logo=php&logoColor=white" />
 
@@ -137,7 +142,47 @@ Ecossistema para cálculo seguro de dose de anestésico local em Odontologia. Im
 
 <img src="https://img.shields.io/badge/Ruby%20on%20Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img src="https://img.shields.io/badge/privado-30363D?style=flat-square" />
 
-App multiplataforma para relatórios odontolegais de perícia forense — perícia de marcas de mordida, com algoritmo de probabilidade de identificação e geração de relatório em PDF. Rails 7.2 API + Supabase com RLS, JWT assimétrico e cadeia de custódia auditável.
+App multiplataforma para relatórios odontolegais de perícia forense — perícia de marcas de mordida, com algoritmo de probabilidade de identificação e geração de relatório em PDF. Rails 8.1 API + Postgres self-hosted com RLS, JWT nativo e cadeia de custódia auditável.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎓 OdontoTrilha
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/privado-30363D?style=flat-square" />
+
+App de estudo gamificado para estudantes de odontologia, com trilhas, lições e questões geradas automaticamente do vault **cerebro-odonto**. Funciona offline e sem servidor, e toda questão mostra de qual nota e de qual livro saiu.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔎 SondaAI Vault
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/privado-30363D?style=flat-square" />
+
+Busca híbrida em literatura odontológica: vetorial com **pgvector** e lexical sem acento, combinadas por RRF. API FastAPI com isolamento por tenant via RLS forçado e modelo de embedding embutido na imagem Docker.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📇 Prospecção B2B
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/privado-30363D?style=flat-square" />
+
+Engine de prospecção B2B integrada ao **Chatwoot** só pela API oficial e por webhooks. API em Rust (axum + sqlx), coleta do Google Maps, RLS por conta, migrations reversíveis e deploy ARM64 no Coolify.
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚡ Quazans Sites
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/privado-30363D?style=flat-square" />
+
+Motor SSR que gera prévias de sites para negócios locais a partir de um payload. **Hono** + Neon Postgres, fotos convertidas para WebP no R2, rastreamento de cliques e exportação em HTML estático.
 
 </td>
 </tr>
@@ -182,6 +227,28 @@ MCP server + CLI + plugin do Claude Code para buscar imagens médicas, odontoló
 Skill de conhecimento para assistentes de IA especializada em Ruby on Rails: OWASP Top 10, autenticação, criptografia, Service Objects, Sidekiq, RSpec e deploy seguro — organizada em referências por tópico.
 
 <a href="https://github.com/LeviReisJs/ruby-on-rails-skill-docs"><img src="https://img.shields.io/badge/ver%20no%20github-BE185D?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔍 seo-optimization-skill-docs
+
+<img src="https://img.shields.io/badge/SEO-4285F4?style=flat-square&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Core%20Web%20Vitals-5B21B6?style=flat-square" /> <img src="https://img.shields.io/badge/open%20source-EC4899?style=flat-square" />
+
+Skill para assistentes de IA especializada em SEO técnico: fundamentos do Google Search, Core Web Vitals, dados estruturados e meta tags para React, Next.js e Vite.
+
+<a href="https://github.com/LeviReisJs/seo-optimization-skill-docs"><img src="https://img.shields.io/badge/ver%20no%20github-BE185D?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧰 agents-kit
+
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/privado-30363D?style=flat-square" />
+
+Kit portátil do meu ambiente de desenvolvimento com IA: agentes, skills, hooks e workflows de code review e auditoria de segurança, com instalador para Windows, Mac e Linux.
 
 </td>
 </tr>
