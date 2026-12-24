@@ -280,8 +280,8 @@ Plugin WordPress escrito do zero que gera Web Stories em AMP automaticamente a p
 
 ### 📈 estatísticas
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeviReisJs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EC4899&icon_color=BE185D&text_color=C9D1D9&locale=pt-br" />
-<img height="165" src="https://streak-stats.demolab.com?user=LeviReisJs&hide_border=true&background=0D1117&stroke=EC4899&ring=EC4899&fire=BE185D&currStreakLabel=EC4899&sideLabels=C9D1D9&dates=8B949E&locale=pt_BR" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=LeviReisJs&show_icons=true&bg_color=21262D&border_color=EC4899&title_color=F472B6&icon_color=F472B6&text_color=F0F6FC&locale=pt-br" />
+<img height="165" src="https://streak-stats.demolab.com?user=LeviReisJs&background=21262D&border=EC4899&stroke=EC4899&ring=EC4899&fire=F472B6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F472B6&sideLabels=F0F6FC&dates=C9D1D9&locale=pt_BR" />
 
 </div>
 
@@ -291,7 +291,10 @@ Plugin WordPress escrito do zero que gera Web Stories em AMP automaticamente a p
 
 ### 🐍 contribution garden
 
-<img src="https://raw.githubusercontent.com/LeviReisJs/LeviReisJs/output/snake.svg" alt="snake" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeviReisJs/LeviReisJs/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/LeviReisJs/LeviReisJs/output/snake.svg" alt="cobrinha percorrendo o gráfico de contribuições" width="100%" />
+</picture>
 
 </div>
 
@@ -301,9 +304,9 @@ Plugin WordPress escrito do zero que gera Web Stories em AMP automaticamente a p
 
 ### 📬 vamos conversar?
 
-<a href="mailto:masterface77@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EC4899" /></a>
-<a href="https://odontodose.com.br"><img src="https://img.shields.io/badge/ODONTODOSE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=EC4899" /></a>
-<a href="https://github.com/LeviReisJs"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=EC4899" /></a>
+<a href="mailto:masterface77@gmail.com"><img src="https://img.shields.io/badge/EMAIL-BE185D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://odontodose.com.br"><img src="https://img.shields.io/badge/ODONTODOSE-BE185D?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/LeviReisJs"><img src="https://img.shields.io/badge/GITHUB-BE185D?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/><br/>
 
